@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PracticaDDD", "PracticaDDD.csproj", "{8E44A545-D167-A7E1-F1BC-AEAF2C110775}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E44A545-D167-A7E1-F1BC-AEAF2C110775}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E44A545-D167-A7E1-F1BC-AEAF2C110775}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E44A545-D167-A7E1-F1BC-AEAF2C110775}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E44A545-D167-A7E1-F1BC-AEAF2C110775}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D276D57D-211C-43DD-8F67-94D1CE6BDB88}
+	EndGlobalSection
+EndGlobal
